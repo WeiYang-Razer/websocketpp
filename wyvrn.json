@@ -1,0 +1,23 @@
+{
+  "name": "websocketpp",
+  "version": "0.8.2.0",
+  "schemaVersion": 2,
+  "kind": "HeaderOnlyLib",
+  "description": "C++ WebSocket client/server library (headers only; pair with asio for transport)",
+  "dependencies": {
+    "asio": "^1.38.0.0"
+  },
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release"
+    ],
+    "configure": [
+      "-DBUILD_EXAMPLES=OFF",
+      "-DBUILD_TESTS=OFF",
+      "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
+    ],
+    "installDir": "install"
+  }
+}

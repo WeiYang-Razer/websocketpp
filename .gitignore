@@ -92,3 +92,10 @@ Makefile
 bin
 
 Testing/Temporary/CTestCostData.txt
+
+# wyvrnpm-generated — do not commit
+/build/
+/wyvrn_internal/
+/wyvrn.lock
+/CMakePresets.json
+/CMakeUserPresets.json
